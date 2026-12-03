@@ -1,0 +1,5 @@
+{"tag": "pre", "savings_vault_balance": 1800000000000000, "burner_balance_base": 3555958798296322, "rsc_reactions": 1, "rsc_reserves_react": 185143400000000000, "rsc_debt_react": 0, "savings_reserves_eth": 499374518000000, "savings_debt_eth": 0}
+{"deposit_tx": "0xe227e88f784c97d1fcc61a96854abd67084c2ed5bf3de5b92be21ee51854728a"}
+{"deposit_status": "0x1", "deposit_block": 66883365}
+{"swept_log": {"tx": "0xd81f119741009cf20bc04d50a43a2e0b7fb984af54a5c7e356645c7381cb211c", "block": 66883373, "amount": 180000000000000}}
+{"tag": "post", "savings_vault_balance": 1620000000000000, "burner_balance_base": 3235711394137707, "rsc_reactions": 2, "rsc_reserves_react": 171996800000000000, "rsc_debt_react": 0, "savings_reserves_eth": 498749036000000, "savings_debt_eth": 0}
